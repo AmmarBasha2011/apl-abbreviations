@@ -2,7 +2,7 @@
   "name": "abbreviations",
   "package": "abbreviations",
   "version": "1.0.0",
-  "title": "مكتبة abbreviations — مكتبة abbreviations للغة APL للغة APL",
+  "title": "مكتبة abbreviations للغة APL",
   "description": "مكتبة abbreviations للغة APL. كلمات عربية للغة APL تلف حزمة abbreviations.",
   "entry": "abbreviations_funcs.py",
   "license": "PSF-2.0",
