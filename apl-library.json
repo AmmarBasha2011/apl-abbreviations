@@ -1,20 +1,20 @@
 {
-  "name": "abbreviations",
-  "package": "abbreviations",
-  "version": "1.0.0",
-  "title": "مكتبة abbreviations للغة APL",
-  "description": "مكتبة abbreviations للغة APL. كلمات عربية للغة APL تلف حزمة abbreviations.",
-  "entry": "abbreviations_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "abbreviations"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "abbreviations"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-abbreviations"
+ "name": "abbreviations",
+ "package": "abbreviations",
+ "version": "1.0.0",
+ "title": "مكتبة abbreviations للغة APL",
+ "description": "استخراج الاختصارات وتعريفاتها من النصوص بأسماء عربية بخوارزمية Schwartz-Hearst، مع اختيار أفضل تعريف لكل اختصار.",
+ "entry": "abbreviations_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "abbreviations"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "abbreviations"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-abbreviations"
 }
